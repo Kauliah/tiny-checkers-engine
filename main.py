@@ -102,7 +102,7 @@ class W:
   return F2
 class X(Exception):pass
 def B2(p,o,q):
- b=(5e3,15e3,35e3)[(o>=1000)+(o>=1450)]
+ b=(5e3,25e3,35e3)[(o>=1000)+(o>=1450)]
  return b//2 if p<6 else b
 def o(t):return sum(1<<((ord(t[i+1])-49+ord(t[i+3])-49)//2*4+((ord(t[i])-97+ord(t[i+2])-97)//2>>1)) for i in range(0,len(t)-2,2) if abs(ord(t[i])-ord(t[i+2]))==2)
 def y(b,w,k,s,q,G,L,O2):
